@@ -45,8 +45,8 @@ It allows users to explore global billionaire data through dynamic filters and v
 📁 Project Folder
 │
 ├── app.py                 # Main Streamlit application
-├── Billionaires(2).csv   # Dataset
-├── Billionaire(1).png    # Image used in dashboard
+├── Billionaires.csv   # Dataset
+├── Billionaire.png    # Image used in dashboard
 ├── requirements.txt      # Dependencies
 └── README.md             # Project documentation
 ```
